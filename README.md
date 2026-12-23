@@ -21,7 +21,7 @@ Freeroot is a Linux-distro-independent shell launcher for running Ubuntu and Deb
 Clone the repository and enter its directory:
 
 ```sh
-git clone https://github.com/MinhNekoYT-Alt/freeroot.git
+git clone https://github.com/MinhNeko-Group/freeroot.git
 cd freeroot
 ```
 
